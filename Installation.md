@@ -8,7 +8,7 @@
   * [Starting Katan](#starting-katan)
 
 ## Requirements
-### Java
+### Java 1.8+
 The server was developed using the [Kotlin](https://kotlinlang.org) programming language that compiles for the java virtual machine.\
 So, to run Katan you need to have [Java](https://www.java.com) installed on your machine. Follow the Java [installation instructions](https://java.com/en/download/help/index_installing.html) to proceed.
 
