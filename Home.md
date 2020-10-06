@@ -4,3 +4,4 @@ Welcome to the Katan wiki. Here you will find a complete set of documentation fo
 * [How to install Katan](installation)
 * Developers API
 * Translations
+* [Frequently Asked Questions (FAQ)](faq)
