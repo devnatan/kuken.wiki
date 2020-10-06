@@ -1,7 +1,3 @@
-# Installation
-Below you will see the requirements and steps for installing ONLY the Katan server.\
-CLI and Web Server modules are bundled together with the Katan server, so there will be steps on how to configure them.
-
 ## Contents
 * [Requirements](#requirements)
   * [Java 1.8+](#java)
