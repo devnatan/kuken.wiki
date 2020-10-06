@@ -1,6 +1,3 @@
----
-title: Test
----
 ## Contents
 * [Requirements](#requirements)
   * [Java 1.8+](#java)
