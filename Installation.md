@@ -18,8 +18,8 @@ in packages called containers. Katan makes managing these containers easy and fa
 The servers you create through Katan run in isolated containers that Docker provides.
 
 ### Cryptography
-Katan offers several encryption options so that whoever is using it knows what is the best possible option for him in particular and can change it whenever he wants.\
-However, not all cryptographic libraries can be compiled with Katan, such as: [Argon2](https://github.com/P-H-C/phc-winner-argon2)
+Katan offers several encryption (like [bcrypt](https://en.wikipedia.org/wiki/Bcrypt), which is the default) options so that whoever is using it knows what is the best possible option for him in particular and can change it whenever he wants.\
+However, not all cryptography libraries can be compiled with Katan, such as: [Argon2](https://github.com/P-H-C/phc-winner-argon2)
 
 So, if you plan on using some kind of native encryption library that is supported by Katan,\
 make sure it can be loaded on your machine. Otherwise Katan will display a fatal level error at startup and will not turn on.
@@ -27,7 +27,7 @@ make sure it can be loaded on your machine. Otherwise Katan will display a fatal
 > **TIP:** the hash used for encryption can be changed in the configuration.
 ```hocon
 security {
-    crypto {
+    crypt {
         hash = Argon2
     }
 }
@@ -35,7 +35,7 @@ security {
 
 ## Getting started
 ### Downloading
-You can get a version of the Katan server from the Github [releases](https://github.com/KatanPanel/Katan/releases) tab.
+You can get a version of the Katan server from the GitHub [releases](https://github.com/KatanPanel/Katan/releases) tab.
 
 ### Starting Katan
 After downloading the .jar file, place it in a folder and create a .sh (on Linux) or .bat (on Windows) file to start Katan.
