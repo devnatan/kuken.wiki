@@ -1,1 +1,4 @@
-Welcome to the Katan wiki!
+Welcome to the Katan wiki. Here you will find a complete set of documentation for the server, describing how to install, configure, configure and effectively use Katan.
+
+## Let's get started!
+* [Installation](installation)
