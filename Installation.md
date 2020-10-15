@@ -18,7 +18,7 @@ make sure it can be loaded on your machine. Otherwise Katan will display a fatal
 > **TIP:** the hash used for encryption can be changed in the configuration.
 ```hocon
 security {
-    crypt {
+    crypto {
         hash = Argon2
     }
 }
