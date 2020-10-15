@@ -33,3 +33,21 @@ java -Dkatan.environment=dev -jar Katan-version-all.jar
 
 Change the way in which Katan will run through the `katan.environment` property.\
 You can see the list of valid values for the property at [`Environment#L9`](https://github.com/KatanPanel/Katan/blob/e893de2f9217afacc8fee3e4597773b73072b13b/api/src/main/kotlin/me/devnatan/katan/api/Environment.kt#L9).
+
+#### Folder structure
+After installing and connecting Katan, the folder structure should look like this.
+```
+├── plugins/
+│   └── ...
+├── data/
+│   └── ...
+├── compose/
+│   └── example/
+│       └── docker-compose.yml
+├── presets/
+│   └── example-preset.json
+├── translations/
+│   └── en-US.properties
+├── katan.conf
+└── web-server.conf
+```
