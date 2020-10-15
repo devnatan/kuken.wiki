@@ -4,7 +4,7 @@ You can also find out about frequently asked questions, and the developer api fo
 
 ### 🧐 Let's get started!
 * [Installation](installation)
-  * Environment Variables
+  * System properties
   * Database settings
   * Features
     * Caching service
