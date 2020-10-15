@@ -1,23 +1,14 @@
-## Contents
-* [Requirements](#requirements)
-  * [Java 1.8+](#java)
-  * [Docker](#docker)
-  * [Cryptography](#cryptography)
-* [Getting started](#getting-started)
-  * [Downloading](#downloading)
-  * [Starting Katan](#starting-katan)
-
 ## Requirements
-### Java 1.8+
+#### Java 1.8+
 The server was developed using the [Kotlin](https://kotlinlang.org) programming language that compiles for the java virtual machine.\
 So, to run Katan you need to have [Java](https://www.java.com) installed on your machine. Follow the Java [installation instructions](https://java.com/en/download/help/index_installing.html) to proceed.
 
-### Docker
+#### Docker
 [Docker](https://www.docker.com) is a set of platform-as-a-service products that use operating system-level virtualization to deliver software\
 in packages called containers. Katan makes managing these containers easy and fast, dynamically and without complications.\
 The servers you create through Katan run in isolated containers that Docker provides.
 
-### Cryptography
+#### Cryptography
 Katan offers several encryption (like [bcrypt](https://en.wikipedia.org/wiki/Bcrypt), which is the default) options so that whoever is using it knows what is the best possible option for him in particular and can change it whenever he wants.\
 However, not all cryptography libraries can be compiled with Katan, such as: [Argon2](https://github.com/P-H-C/phc-winner-argon2)
 
@@ -34,14 +25,11 @@ security {
 ```
 
 ## Getting started
-### Downloading
-You can get a version of the Katan server from the GitHub [releases](https://github.com/KatanPanel/Katan/releases) tab.
-
-### Starting Katan
+You can get a version of the Katan server from the GitHub [releases](https://github.com/KatanPanel/Katan/releases) tab.\
 After downloading the .jar file, place it in a folder and create a .sh (on Linux) or .bat (on Windows) file to start Katan.
 ```sh
 java -Dkatan.environment=dev -jar Katan-version-all.jar
 ```
 
 Change the way in which Katan will run through the `katan.environment` property.\
-You can see the list of valid values for the property [here](https://github.com/KatanPanel/Katan/blob/master/api/src/main/kotlin/me/devnatan/katan/api/Environment.kt).
+You can see the list of valid values for the property at [`Environment#L9`](https://github.com/KatanPanel/Katan/blob/e893de2f9217afacc8fee3e4597773b73072b13b/api/src/main/kotlin/me/devnatan/katan/api/Environment.kt#L9).
