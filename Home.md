@@ -6,21 +6,21 @@ You can also find out about frequently asked questions, and the developer api fo
 * [Installation](installation)
   * System properties
   * Database settings
-  * Features
-    * Caching service
-    * Metrics
+  * Caching service
   * Translations
 * Getting started
-  * CLI
+  * Command Line Interface (CLI)
   * Web Server
+    * Metrics
 * Developers API
   * Creating a plugin
     * Phases and Handlers
     * Listening and publishing events
     * Asynchronous and work-intensive codes
+    * Commands system
   * Server Compositions API
     * What is a server composition?
     * Understanding the composition life cycle
     * Manufacturing synthetic compositions
-  * CLI integration
+    * CLI integration
 * Frequently Asked Questions (FAQ)
