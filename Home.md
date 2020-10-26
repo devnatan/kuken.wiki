@@ -7,6 +7,7 @@ You can also find out about frequently asked questions, and the developer api fo
   * System properties
   * Database settings
   * Caching service
+  * Game presets
   * Translations
 * Getting started
   * CLI Reference
