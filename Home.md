@@ -9,9 +9,15 @@ You can also find out about frequently asked questions, and the developer api fo
   * Caching service
   * Translations
 * Getting started
-  * Command Line Interface (CLI)
+  * CLI Reference
+    * katan (base command)
+    * katan account
+    * katan compose
+    * katan plugin
+    * katan server
   * Web Server
     * Metrics
+    * Security
 * Developers API
   * Creating a plugin
     * Phases and Handlers
